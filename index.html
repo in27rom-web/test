@@ -15,15 +15,22 @@
     overflow: hidden; 
   }
   .heart { 
-    font-size: 180px; 
+    font-size: 50vh; /* 50% от высоты экрана */
     line-height: 1;
+    animation: pulse 1s infinite alternate; /* Добавим легкое биение */
+  }
+  /* Анимация биения сердца */
+  @keyframes pulse {
+    from { transform: scale(1); }
+    to { transform: scale(1.1); }
   }
 </style>
 </head>
 <body>
   <div class="heart">❤️</div>
   <script>
-    setTimeout(() => { document.body.innerHTML = ''; }, 2000);
+    // 10000 миллисекунд = 10 секунд
+    setTimeout(() => { document.body.innerHTML = ''; }, 10000);
   </script>
 </body>
 </html>
